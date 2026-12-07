@@ -6,89 +6,131 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#14532d">
 <link rel="manifest" href="./manifest.json">
-<title>سوقنا | بوابتك للتسوق الفلسطيني</title>
+<title>سوقنا | السوق الفلسطيني</title>
 
 <style>
-*{box-sizing:border-box}
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#f7f9f7;
-color:#222;
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f9f7;
+  color: #222;
 }
-header{
-background:#14532d;
-color:white;
-padding:22px 15px;
-text-align:center;
+
+header {
+  background: #14532d;
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
 }
-header h1{font-size:35px;margin:0}
-nav{
-background:#166534;
-padding:15px;
-text-align:center;
+
+header h1 { font-size: 36px; margin: 0; }
+
+nav {
+  background: #166534;
+  padding: 15px;
+  text-align: center;
 }
-nav a{
-color:white;
-text-decoration:none;
-margin:8px;
-font-size:14px;
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
 }
-.hero{
-text-align:center;
-padding:65px 20px;
-background:#e8f5e9;
+
+.hero {
+  background: #e8f5e9;
+  padding: 55px 18px;
+  text-align: center;
 }
-.hero h2{
-color:#14532d;
-font-size:30px;
+
+.hero h2 {
+  color: #14532d;
+  font-size: 29px;
 }
-.hero p{
-line-height:2;
-max-width:600px;
-margin:15px auto;
+
+.hero p {
+  line-height: 2;
+  max-width: 650px;
+  margin: auto;
 }
-.btn{
-display:inline-block;
-background:#15803d;
-color:white;
-padding:13px 22px;
-border-radius:8px;
-text-decoration:none;
-margin:8px;
-border:0;
+
+section {
+  padding: 35px 18px;
+  text-align: center;
 }
-section{
-padding:35px 18px;
-text-align:center;
+
+.container {
+  max-width: 850px;
+  margin: auto;
 }
-.container{
-max-width:900px;
-margin:auto;
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
 }
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-gap:15px;
-margin-top:25px;
+
+.card {
+  background: white;
+  padding: 25px 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #ddd;
 }
-.card{
-background:white;
-padding:25px 15px;
-border-radius:12px;
-box-shadow:0 2px 10px #ddd;
+
+.card h3 { color: #14532d; }
+
+.icon { font-size: 40px; }
+
+.partner { background: #e8f5e9; }
+
+form {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  max-width: 550px;
+  margin: 25px auto;
+  box-shadow: 0 2px 10px #ddd;
 }
-.card h3{color:#14532d}
-.icon{font-size:38px}
-.partner{
-background:#e8f5e9;
+
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
 }
-footer{
-background:#14532d;
-color:white;
-text-align:center;
-padding:25px;
-line-height:2;
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+button, .btn {
+  display: inline-block;
+  background: #15803d;
+  color: white;
+  border: 0;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover, .btn:hover { background: #14532d; }
+
+footer {
+  background: #14532d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  line-height: 2;
 }
 </style>
 </head>
@@ -96,138 +138,146 @@ line-height:2;
 <body>
 
 <header>
-<h1>🛒 سوقنا</h1>
-<p>بوابتك إلى التسوق الفلسطيني</p>
+  <h1>🛒 سوقنا</h1>
+  <p>بوابتك إلى التسوق الفلسطيني 🇵🇸</p>
 </header>
 
 <nav>
-<a href="#home">الرئيسية</a>
-<a href="#about">عن سوقنا</a>
-<a href="#partners">الشراكة التجارية</a>
-<a href="#contact">تواصل معنا</a>
+  <a href="#home">الرئيسية</a>
+  <a href="#about">عن سوقنا</a>
+  <a href="#partners">الشراكة التجارية</a>
+  <a href="#application">طلب الانضمام</a>
+  <a href="#contact">تواصل معنا</a>
 </nav>
 
 <div class="hero" id="home">
-<h2>كل السوق الفلسطيني في مكان واحد 🇵🇸</h2>
-<p>
-سوقنا منصة فلسطينية تهدف إلى تسهيل الوصول
-إلى المتاجر الإلكترونية وتعزيز التجارة الرقمية
-من خلال التسويق بالعمولة.
-</p>
-<a href="#about" class="btn">اكتشف سوقنا</a>
+  <h2>كل السوق الفلسطيني في مكان واحد</h2>
+  <p>
+    سوقنا منصة فلسطينية تهدف إلى تسهيل الوصول
+    إلى المتاجر الإلكترونية وتعزيز التجارة الرقمية
+    من خلال التسويق بالعمولة.
+  </p>
+  <br>
+  <a href="#application" class="btn">انضم كشريك تجاري</a>
 </div>
 
 <section id="about">
-<div class="container">
-<h2>كيف يعمل سوقنا؟</h2>
+  <div class="container">
+    <h2>كيف يعمل سوقنا؟</h2>
 
-<div class="cards">
-<div class="card">
-<div class="icon">🛍️</div>
-<h3>تصفح المتاجر</h3>
-<p>اكتشف المتاجر الإلكترونية المشاركة في منصتنا.</p>
-</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🛍️</div>
+        <h3>تصفح المتاجر</h3>
+        <p>اكتشف المتاجر الإلكترونية المشاركة.</p>
+      </div>
 
-<div class="card">
-<div class="icon">🔗</div>
-<h3>روابط موثوقة</h3>
-<p>الوصول إلى المنتجات عبر روابط المتاجر المعتمدة.</p>
-</div>
+      <div class="card">
+        <div class="icon">🔗</div>
+        <h3>روابط موثوقة</h3>
+        <p>الوصول إلى المنتجات عبر روابط معتمدة.</p>
+      </div>
 
-<div class="card">
-<div class="icon">🤝</div>
-<h3>شراكات تجارية</h3>
-<p>التعاون مع المتاجر من خلال برامج التسويق بالعمولة.</p>
-</div>
-</div>
-</div>
+      <div class="card">
+        <div class="icon">🤝</div>
+        <h3>شراكات تجارية</h3>
+        <p>التعاون مع المتاجر ضمن برامج العمولة.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section>
-<div class="container">
-<h2>المنتجات والمتاجر</h2>
-<div class="card">
-<div class="icon">🚀</div>
-<h3>قريباً في سوقنا</h3>
-<p>نعمل على إتمام الشراكات والموافقات اللازمة
-قبل إطلاق دليل المنتجات والمتاجر.</p>
-</div>
-</div>
+  <div class="container">
+    <h2>المنتجات والمتاجر</h2>
+    <div class="card">
+      <div class="icon">🚀</div>
+      <h3>قريباً في سوقنا</h3>
+      <p>
+        نعمل على إتمام الشراكات والموافقات اللازمة
+        قبل إطلاق دليل المنتجات والمتاجر.
+      </p>
+    </div>
+  </div>
 </section>
 
 <section class="partner" id="partners">
-<div class="container">
-<h2>هل تمتلك متجراً إلكترونياً؟</h2>
-<p>
-ندعوك للانضمام إلى شبكة شركاء سوقنا
-والمساهمة في تطوير التجارة الإلكترونية الفلسطينية.
-</p>
-<p>نرحب بالمتاجر الراغبة في التعاون معنا
-ضمن برامج التسويق بالعمولة.</p>
-<a class="btn" href="#contact">تواصل للشراكة</a>
-</div>
+  <div class="container">
+    <h2>هل تمتلك متجراً إلكترونياً؟</h2>
+    <p>
+      ندعوك للانضمام إلى شبكة شركاء سوقنا
+      والمساهمة في تطوير التجارة الإلكترونية الفلسطينية.
+    </p>
+    <a href="#application" class="btn">قدّم طلب الشراكة</a>
+  </div>
 </section>
 
 <section id="application">
-<div class="container">
-<h2>طلب الانضمام إلى شركاء سوقنا</h2>
-<p>يسعدنا استقبال طلبات المتاجر الإلكترونية الفلسطينية.</p>
+  <div class="container">
+    <h2>طلب الانضمام إلى شركاء سوقنا</h2>
+    <p>املأ البيانات التالية وسنتواصل معك بخصوص الشراكة.</p>
 
-<form action="https://formsubmit.co/PUT_YOUR_EMAIL_HERE" method="POST">
+    <form action="https://formsubmit.co/ms241908@gmail.com"
+          method="POST">
 
-<input type="hidden" name="_subject" value="طلب شراكة جديد - سوقنا">
-<input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_subject"
+             value="طلب شراكة جديد - سوقنا">
 
-<input required name="store" placeholder="اسم المتجر">
-<br><br>
+      <input type="hidden" name="_captcha" value="true">
 
-<input required name="owner" placeholder="اسم صاحب المتجر">
-<br><br>
+      <input type="hidden" name="_template" value="table">
 
-<input required type="email" name="email" placeholder="البريد الإلكتروني">
-<br><br>
+      <label for="store">اسم المتجر</label>
+      <input id="store" type="text" name="اسم المتجر"
+             placeholder="اسم المتجر" required>
 
-<input name="website" placeholder="رابط المتجر الإلكتروني">
-<br><br>
+      <label for="owner">اسم صاحب المتجر</label>
+      <input id="owner" type="text" name="اسم صاحب المتجر"
+             placeholder="اسم صاحب المتجر" required>
 
-<input name="phone" placeholder="رقم الهاتف أو واتساب">
-<br><br>
+      <label for="email">البريد الإلكتروني</label>
+      <input id="email" type="email" name="البريد الإلكتروني"
+             placeholder="البريد الإلكتروني" required>
 
-<textarea required name="message" placeholder="عرّفنا بمتجرك وبرنامج العمولة المقترح"></textarea>
-<br><br>
+      <label for="website">رابط المتجر</label>
+      <input id="website" type="url" name="رابط المتجر"
+             placeholder="https://example.com">
 
-<button type="submit">إرسال طلب الشراكة</button>
-  <button type="submit" style="background:#15803d;color:white;padding:14px 25px;border:0;border-radius:8px;font-size:16px;">
-إرسال طلب الشراكة
-  </button>
-  <button type="submit">
-إرسال طلب الشراكة
-</button>
-</form>
-</form>
-</div>
+      <label for="phone">رقم الهاتف أو واتساب</label>
+      <input id="phone" type="tel" name="رقم الهاتف"
+             placeholder="رقم الهاتف">
+
+      <label for="message">معلومات إضافية</label>
+      <textarea id="message" name="تفاصيل الشراكة"
+                placeholder="عرّفنا بمتجرك وبرنامج العمولة المقترح"
+                required></textarea>
+
+      <button type="submit">إرسال طلب الشراكة</button>
+
+    </form>
+  </div>
 </section>
-<form action="https://formsubmit.co/ms241908@gmail.com" method="POST">
+
 <section id="contact">
-<div class="container">
-<h2>تواصل مع إدارة سوقنا</h2>
-<p>للاستفسارات والشراكات التجارية،
-يمكنكم التواصل مع فريق سوقنا.</p>
-<p>سيتم الإعلان عن قنوات التواصل الرسمية قريباً.</p>
-</div>
+  <div class="container">
+    <h2>تواصل مع إدارة سوقنا</h2>
+    <p>للاستفسارات والشراكات التجارية:</p>
+    <p>ms241908@gmail.com</p>
+  </div>
 </section>
 
 <footer>
-<h2>سوقنا 🇵🇸</h2>
-<p>ندعم التجارة الإلكترونية الفلسطينية</p>
-<p>© 2026 سوقنا - جميع الحقوق محفوظة</p>
+  <h2>سوقنا 🇵🇸</h2>
+  <p>ندعم التجارة الإلكترونية الفلسطينية</p>
+  <p>© 2026 سوقنا - جميع الحقوق محفوظة</p>
 </footer>
 
 <script>
 if ("serviceWorker" in navigator) {
-window.addEventListener("load", () => {
-navigator.serviceWorker.register("./service-worker.js");
-});
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.error(error));
+  });
 }
 </script>
 
