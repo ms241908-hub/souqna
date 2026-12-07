@@ -1,0 +1,14 @@
+
+{
+  "name": "سوقنا - السوق الفلسطيني",
+  "short_name": "سوقنا",
+  "description": "منصة التسوق والتسويق بالعمولة للمتاجر الفلسطينية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14532d",
+  "orientation": "portrait"
+}
