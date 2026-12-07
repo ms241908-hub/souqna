@@ -2,170 +2,193 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#14532d">
-
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js");
-  });
-}
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>سوقنا | Souqna - السوق الإلكتروني الفلسطيني</title>
-<meta name="description" content="سوقنا منصة فلسطينية لاكتشاف المنتجات من المتاجر الإلكترونية.">
+<meta name="theme-color" content="#14532d">
+<link rel="manifest" href="./manifest.json">
+<title>سوقنا | بوابتك للتسوق الفلسطيني</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f5f7f5;color:#222}
-header{background:white;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px #0001}
-.logo{font-size:27px;font-weight:bold;color:#176b45}
-.logo small{display:block;font-size:12px;color:#777}
-nav a{margin:0 8px;text-decoration:none;color:#333;font-size:14px}
-.hero{background:linear-gradient(135deg,#145b3b,#218354);color:white;text-align:center;padding:40px 20px}
-.hero h1{font-size:32px;margin:0 0 15px}
-.hero p{line-height:1.8}
-.search{max-width:550px;margin:20px auto;display:flex;background:white;border-radius:10px;overflow:hidden}
-.search input{flex:1;border:0;padding:15px;font-size:16px;outline:none;min-width:0}
-.search button{border:0;background:#f2c94c;padding:0 20px;font-weight:bold}
-.categories{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:22px 10px}
-.categories button{border:1px solid #ddd;background:white;padding:11px 18px;border-radius:25px;cursor:pointer}
-.categories button.active{background:#176b45;color:white;border-color:#176b45}
-section{padding:20px 5%}
-h2{text-align:center;color:#176b45}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
-.card{background:white;border-radius:12px;padding:14px;text-align:center;box-shadow:0 2px 8px #0000000a}
-.photo{height:115px;background:#edf3ee;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:50px}
-.card h3{font-size:16px;min-height:38px}
-.price{color:#176b45;font-size:19px;font-weight:bold}
-.store{font-size:12px;color:#777;margin:8px}
-.card a{display:block;background:#176b45;color:white;text-decoration:none;padding:11px;border-radius:7px;margin-top:12px}
-.card a:hover{background:#104b30}
-.empty{text-align:center;padding:30px;color:#777;display:none}
-.about{background:white;border-radius:12px;text-align:center;line-height:2}
-footer{background:#173c2b;color:white;text-align:center;padding:25px;margin-top:30px;line-height:1.8}
-@media(max-width:500px){header{padding:12px 4%}nav a{font-size:12px;margin:0 4px}.hero h1{font-size:25px}}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f7f9f7;
+color:#222;
+}
+header{
+background:#14532d;
+color:white;
+padding:22px 15px;
+text-align:center;
+}
+header h1{font-size:35px;margin:0}
+nav{
+background:#166534;
+padding:15px;
+text-align:center;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:8px;
+font-size:14px;
+}
+.hero{
+text-align:center;
+padding:65px 20px;
+background:#e8f5e9;
+}
+.hero h2{
+color:#14532d;
+font-size:30px;
+}
+.hero p{
+line-height:2;
+max-width:600px;
+margin:15px auto;
+}
+.btn{
+display:inline-block;
+background:#15803d;
+color:white;
+padding:13px 22px;
+border-radius:8px;
+text-decoration:none;
+margin:8px;
+border:0;
+}
+section{
+padding:35px 18px;
+text-align:center;
+}
+.container{
+max-width:900px;
+margin:auto;
+}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:15px;
+margin-top:25px;
+}
+.card{
+background:white;
+padding:25px 15px;
+border-radius:12px;
+box-shadow:0 2px 10px #ddd;
+}
+.card h3{color:#14532d}
+.icon{font-size:38px}
+.partner{
+background:#e8f5e9;
+}
+footer{
+background:#14532d;
+color:white;
+text-align:center;
+padding:25px;
+line-height:2;
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">سوقنا <small>Souqna | السوق الإلكتروني الفلسطيني</small></div>
-<nav>
-<a href="#home">الرئيسية</a>
-<a href="#products">المنتجات</a>
-<a href="#about">من نحن</a>
-</nav>
+<h1>🛒 سوقنا</h1>
+<p>بوابتك إلى التسوق الفلسطيني</p>
 </header>
 
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#about">عن سوقنا</a>
+<a href="#partners">الشراكة التجارية</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
+
 <div class="hero" id="home">
-<h1>كل ما تبحث عنه في سوقنا</h1>
-<p>اكتشف المنتجات المميزة من المتاجر الإلكترونية<br>وتسوق بسهولة من مكان واحد.</p>
-<div class="search">
-<input id="searchInput" type="search" placeholder="ابحث عن منتج...">
-<button onclick="searchProducts()">بحث</button>
-</div>
-</div>
-
-<div class="categories">
-<button class="active" onclick="filterCategory('all',this)">الكل</button>
-<button onclick="filterCategory('clothes',this)">👕 الملابس</button>
-<button onclick="filterCategory('fashion',this)">👗 الأزياء</button>
-<button onclick="filterCategory('bags',this)">👜 الحقائب</button>
-<button onclick="filterCategory('shoes',this)">👟 الأحذية</button>
-</div>
-
-<section id="products">
-<h2>منتجات مختارة</h2>
-<div class="products" id="productList">
-
-<div class="card" data-category="clothes" data-name="قميص رجالي">
-<div class="photo">👕</div>
-<h3>قميص رجالي أنيق</h3>
-<div class="price">₪ 59</div>
-<div class="store">متجر شريك</div>
-<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
-</div>
-
-<div class="card" data-category="fashion" data-name="فستان نسائي">
-<div class="photo">👗</div>
-<h3>فستان نسائي عصري</h3>
-<div class="price">₪ 89</div>
-<div class="store">متجر شريك</div>
-<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
-</div>
-
-<div class="card" data-category="bags" data-name="حقيبة يد">
-<div class="photo">👜</div>
-<h3>حقيبة يد أنيقة</h3>
-<div class="price">₪ 75</div>
-<div class="store">متجر شريك</div>
-<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
-</div>
-
-<div class="card" data-category="shoes" data-name="حذاء رياضي">
-<div class="photo">👟</div>
-<h3>حذاء رياضي مميز</h3>
-<div class="price">₪ 99</div>
-<div class="store">متجر شريك</div>
-<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
-</div>
-
-</div>
-<div class="empty" id="emptyMessage">لا توجد منتجات مطابقة للبحث.</div>
-<p style="text-align:center;color:#777;font-size:13px;line-height:1.8">
-المنتجات والأسعار المعروضة تجريبية. سيتم إضافة روابط المتاجر والعمولات بعد اعتماد الشراكات.
+<h2>كل السوق الفلسطيني في مكان واحد 🇵🇸</h2>
+<p>
+سوقنا منصة فلسطينية تهدف إلى تسهيل الوصول
+إلى المتاجر الإلكترونية وتعزيز التجارة الرقمية
+من خلال التسويق بالعمولة.
 </p>
-</section>
+<a href="#about" class="btn">اكتشف سوقنا</a>
+</div>
 
 <section id="about">
-<div class="about">
-<h2>من نحن؟</h2>
-<p>سوقنا منصة فلسطينية تهدف إلى تسهيل اكتشاف المنتجات والتسوق من المتاجر الإلكترونية.<br>
-نسعى لتقديم تجربة تسوق بسيطة ومميزة للمستخدم الفلسطيني.</p>
+<div class="container">
+<h2>كيف يعمل سوقنا؟</h2>
+
+<div class="cards">
+<div class="card">
+<div class="icon">🛍️</div>
+<h3>تصفح المتاجر</h3>
+<p>اكتشف المتاجر الإلكترونية المشاركة في منصتنا.</p>
+</div>
+
+<div class="card">
+<div class="icon">🔗</div>
+<h3>روابط موثوقة</h3>
+<p>الوصول إلى المنتجات عبر روابط المتاجر المعتمدة.</p>
+</div>
+
+<div class="card">
+<div class="icon">🤝</div>
+<h3>شراكات تجارية</h3>
+<p>التعاون مع المتاجر من خلال برامج التسويق بالعمولة.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2>المنتجات والمتاجر</h2>
+<div class="card">
+<div class="icon">🚀</div>
+<h3>قريباً في سوقنا</h3>
+<p>نعمل على إتمام الشراكات والموافقات اللازمة
+قبل إطلاق دليل المنتجات والمتاجر.</p>
+</div>
+</div>
+</section>
+
+<section class="partner" id="partners">
+<div class="container">
+<h2>هل تمتلك متجراً إلكترونياً؟</h2>
+<p>
+ندعوك للانضمام إلى شبكة شركاء سوقنا
+والمساهمة في تطوير التجارة الإلكترونية الفلسطينية.
+</p>
+<p>نرحب بالمتاجر الراغبة في التعاون معنا
+ضمن برامج التسويق بالعمولة.</p>
+<a class="btn" href="#contact">تواصل للشراكة</a>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>تواصل مع إدارة سوقنا</h2>
+<p>للاستفسارات والشراكات التجارية،
+يمكنكم التواصل مع فريق سوقنا.</p>
+<p>سيتم الإعلان عن قنوات التواصل الرسمية قريباً.</p>
 </div>
 </section>
 
 <footer>
-<strong>سوقنا | Souqna</strong><br>
-من فلسطين، إلى كل بيت ❤️<br>
-© 2026 سوقنا - جميع الحقوق محفوظة
+<h2>سوقنا 🇵🇸</h2>
+<p>ندعم التجارة الإلكترونية الفلسطينية</p>
+<p>© 2026 سوقنا - جميع الحقوق محفوظة</p>
 </footer>
 
 <script>
-let currentCategory='all';
-
-function filterCategory(category,button){
-currentCategory=category;
-document.querySelectorAll('.categories button').forEach(b=>b.classList.remove('active'));
-button.classList.add('active');
-searchProducts();
-}
-
-function searchProducts(){
-let query=document.getElementById('searchInput').value.trim().toLowerCase();
-let cards=document.querySelectorAll('.card');
-let count=0;
-
-cards.forEach(card=>{
-let name=card.dataset.name.toLowerCase();
-let category=card.dataset.category;
-let matchesName=name.includes(query);
-let matchesCategory=currentCategory==='all'||category===currentCategory;
-card.style.display=matchesName&&matchesCategory?'block':'none';
-if(matchesName&&matchesCategory)count++;
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", () => {
+navigator.serviceWorker.register("./service-worker.js");
 });
-
-document.getElementById('emptyMessage').style.display=count===0?'block':'none';
 }
-
-function visitStore(link){
-alert('سيتم تفعيل رابط المتجر والتسويق بالعمولة عند اعتماد الشراكة.');
-return false;
-}
-
-document.getElementById('searchInput').addEventListener('input',searchProducts);
 </script>
 
 </body>
