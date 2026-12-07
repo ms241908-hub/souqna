@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سوقنا | التسوق الذكي</title>
+<meta name="description" content="سوقنا منصة فلسطينية للتسوق الإلكتروني والتسويق بالعمولة">
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f6f7f9;
+color:#222;
+}
+header{
+background:#123c32;
+color:white;
+padding:20px;
+text-align:center;
+}
+.logo{font-size:32px;font-weight:bold}
+header p{margin:8px 0}
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+padding:15px;
+background:white;
+}
+nav a{
+color:#123c32;
+text-decoration:none;
+font-weight:bold;
+}
+.hero{
+background:linear-gradient(135deg,#123c32,#25866a);
+color:white;
+text-align:center;
+padding:55px 20px;
+}
+.hero h1{font-size:32px}
+.hero p{font-size:18px;line-height:1.8}
+.search{
+width:90%;
+max-width:500px;
+padding:14px;
+border:0;
+border-radius:8px;
+margin-top:15px;
+font-size:16px;
+}
+.container{
+max-width:1100px;
+margin:auto;
+padding:25px 15px;
+}
+h2{color:#123c32}
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+gap:12px;
+}
+.category{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:12px;
+font-weight:bold;
+box-shadow:0 2px 8px #ddd;
+}
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:18px;
+}
+.product{
+background:white;
+border-radius:12px;
+padding:18px;
+text-align:center;
+box-shadow:0 2px 8px #ddd;
+}
+.product .emoji{font-size:55px}
+.product h3{margin:12px 0}
+.price{
+color:#16804c;
+font-size:20px;
+font-weight:bold;
+}
+button{
+background:#16804c;
+color:white;
+border:0;
+padding:12px 20px;
+border-radius:8px;
+font-size:15px;
+cursor:pointer;
+}
+button:hover{background:#105d37}
+.stores{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+.store{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+}
+.affiliate{
+background:#e4f3ec;
+padding:30px 20px;
+text-align:center;
+border-radius:12px;
+line-height:2;
+}
+footer{
+background:#123c32;
+color:white;
+text-align:center;
+padding:30px 15px;
+margin-top:30px;
+line-height:2;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🛍️ سوقنا</div>
+<p>منصتك الفلسطينية للتسوق الذكي</p>
+</header>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#categories">الأقسام</a>
+<a href="#products">المنتجات</a>
+<a href="#stores">المتاجر</a>
+<a href="#affiliate">التسويق بالعمولة</a>
+</nav>
+
+<section class="hero" id="home">
+<h1>أهلاً بك في سوقنا</h1>
+<p>اكتشف أفضل المنتجات والعروض من المتاجر الإلكترونية الفلسطينية.</p>
+<input class="search" id="search" type="search"
+placeholder="ابحث عن منتج..." oninput="searchProducts()">
+</section>
+
+<main class="container">
+
+<section id="categories">
+<h2>تسوق حسب الأقسام</h2>
+<div class="categories">
+<div class="category">📱 الإلكترونيات</div>
+<div class="category">👕 الملابس</div>
+<div class="category">🏠 المنزل</div>
+<div class="category">💄 الجمال</div>
+<div class="category">🎮 الألعاب</div>
+<div class="category">🛒 منتجات متنوعة</div>
+</div>
+</section>
+
+<section id="products">
+<h2>منتجات مميزة</h2>
+<div class="products" id="productList">
+
+<div class="product" data-name="سماعات لاسلكية">
+<div class="emoji">🎧</div>
+<h3>سماعات لاسلكية</h3>
+<p>منتج مميز لعشاق التقنية</p>
+<div class="price">ابتداءً من 50 شيكل</div>
+<br>
+<button onclick="showMessage()">اكتشف المنتج</button>
+</div>
+
+<div class="product" data-name="ساعة ذكية">
+<div class="emoji">⌚</div>
+<h3>ساعة ذكية</h3>
+<p>تصميم أنيق ومميزات متعددة</p>
+<div class="price">ابتداءً من 100 شيكل</div>
+<br>
+<button onclick="showMessage()">اكتشف المنتج</button>
+</div>
+
+<div class="product" data-name="حقيبة عصرية">
+<div class="emoji">👜</div>
+<h3>حقيبة عصرية</h3>
+<p>أناقة تناسب جميع الأوقات</p>
+<div class="price">ابتداءً من 70 شيكل</div>
+<br>
+<button onclick="showMessage()">اكتشف المنتج</button>
+</div>
+
+</div>
+</section>
+
+<section id="stores">
+<h2>متاجرنا الشريكة</h2>
+<div class="stores">
+<div class="store">
+<h3>متجركم</h3>
+<p>اكتشف المنتجات والعروض</p>
+</div>
+<div class="store">
+<h3>Mart</h3>
+<p>تسوق المنتجات المتنوعة</p>
+</div>
+<div class="store">
+<h3>دروبي</h3>
+<p>اكتشف المزيد من المنتجات</p>
+</div>
+</div>
+</section>
+
+<section id="affiliate">
+<h2>التسويق بالعمولة</h2>
+<div class="affiliate">
+<h3>تسوق وشارك واربح!</h3>
+<p>نسعى لربط المتسوقين بالمتاجر الإلكترونية
+من خلال نظام التسويق بالعمولة.</p>
+<p>قريباً: برنامج الشركاء والعمولات.</p>
+<button onclick="alert('سيتم فتح التسجيل عند إطلاق البرنامج')">
+انضم إلى شركائنا
+</button>
+</div>
+</section>
+
+</main>
+
+<footer>
+<h2 style="color:white">سوقنا Souqna</h2>
+<p>منصة فلسطينية للتسوق الإلكتروني والتسويق بالعمولة.</p>
+<p>© 2026 جميع الحقوق محفوظة لسوقنا</p>
+</footer>
+
+<script>
+function showMessage(){
+alert("سيتم إضافة رابط المتجر والمنتج قريباً.");
+}
+
+function searchProducts(){
+let value=document.getElementById("search").value.toLowerCase();
+let products=document.querySelectorAll(".product");
+products.forEach(product=>{
+let name=product.dataset.name.toLowerCase();
+product.style.display=name.includes(value)?"block":"none";
+});
+}
+</script>
+
+</body>
+</html>
