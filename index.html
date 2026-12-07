@@ -4,252 +4,158 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>سوقنا | التسوق الذكي</title>
-<meta name="description" content="سوقنا منصة فلسطينية للتسوق الإلكتروني والتسويق بالعمولة">
+<title>سوقنا | Souqna - السوق الإلكتروني الفلسطيني</title>
+<meta name="description" content="سوقنا منصة فلسطينية لاكتشاف المنتجات من المتاجر الإلكترونية.">
 <style>
 *{box-sizing:border-box}
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#f6f7f9;
-color:#222;
-}
-header{
-background:#123c32;
-color:white;
-padding:20px;
-text-align:center;
-}
-.logo{font-size:32px;font-weight:bold}
-header p{margin:8px 0}
-nav{
-display:flex;
-justify-content:center;
-gap:20px;
-flex-wrap:wrap;
-padding:15px;
-background:white;
-}
-nav a{
-color:#123c32;
-text-decoration:none;
-font-weight:bold;
-}
-.hero{
-background:linear-gradient(135deg,#123c32,#25866a);
-color:white;
-text-align:center;
-padding:55px 20px;
-}
-.hero h1{font-size:32px}
-.hero p{font-size:18px;line-height:1.8}
-.search{
-width:90%;
-max-width:500px;
-padding:14px;
-border:0;
-border-radius:8px;
-margin-top:15px;
-font-size:16px;
-}
-.container{
-max-width:1100px;
-margin:auto;
-padding:25px 15px;
-}
-h2{color:#123c32}
-.categories{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
-gap:12px;
-}
-.category{
-background:white;
-padding:20px;
-text-align:center;
-border-radius:12px;
-font-weight:bold;
-box-shadow:0 2px 8px #ddd;
-}
-.products{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-gap:18px;
-}
-.product{
-background:white;
-border-radius:12px;
-padding:18px;
-text-align:center;
-box-shadow:0 2px 8px #ddd;
-}
-.product .emoji{font-size:55px}
-.product h3{margin:12px 0}
-.price{
-color:#16804c;
-font-size:20px;
-font-weight:bold;
-}
-button{
-background:#16804c;
-color:white;
-border:0;
-padding:12px 20px;
-border-radius:8px;
-font-size:15px;
-cursor:pointer;
-}
-button:hover{background:#105d37}
-.stores{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-gap:15px;
-}
-.store{
-background:white;
-padding:20px;
-border-radius:12px;
-text-align:center;
-}
-.affiliate{
-background:#e4f3ec;
-padding:30px 20px;
-text-align:center;
-border-radius:12px;
-line-height:2;
-}
-footer{
-background:#123c32;
-color:white;
-text-align:center;
-padding:30px 15px;
-margin-top:30px;
-line-height:2;
-}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f7f5;color:#222}
+header{background:white;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px #0001}
+.logo{font-size:27px;font-weight:bold;color:#176b45}
+.logo small{display:block;font-size:12px;color:#777}
+nav a{margin:0 8px;text-decoration:none;color:#333;font-size:14px}
+.hero{background:linear-gradient(135deg,#145b3b,#218354);color:white;text-align:center;padding:40px 20px}
+.hero h1{font-size:32px;margin:0 0 15px}
+.hero p{line-height:1.8}
+.search{max-width:550px;margin:20px auto;display:flex;background:white;border-radius:10px;overflow:hidden}
+.search input{flex:1;border:0;padding:15px;font-size:16px;outline:none;min-width:0}
+.search button{border:0;background:#f2c94c;padding:0 20px;font-weight:bold}
+.categories{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:22px 10px}
+.categories button{border:1px solid #ddd;background:white;padding:11px 18px;border-radius:25px;cursor:pointer}
+.categories button.active{background:#176b45;color:white;border-color:#176b45}
+section{padding:20px 5%}
+h2{text-align:center;color:#176b45}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+.card{background:white;border-radius:12px;padding:14px;text-align:center;box-shadow:0 2px 8px #0000000a}
+.photo{height:115px;background:#edf3ee;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:50px}
+.card h3{font-size:16px;min-height:38px}
+.price{color:#176b45;font-size:19px;font-weight:bold}
+.store{font-size:12px;color:#777;margin:8px}
+.card a{display:block;background:#176b45;color:white;text-decoration:none;padding:11px;border-radius:7px;margin-top:12px}
+.card a:hover{background:#104b30}
+.empty{text-align:center;padding:30px;color:#777;display:none}
+.about{background:white;border-radius:12px;text-align:center;line-height:2}
+footer{background:#173c2b;color:white;text-align:center;padding:25px;margin-top:30px;line-height:1.8}
+@media(max-width:500px){header{padding:12px 4%}nav a{font-size:12px;margin:0 4px}.hero h1{font-size:25px}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">🛍️ سوقنا</div>
-<p>منصتك الفلسطينية للتسوق الذكي</p>
-</header>
-
+<div class="logo">سوقنا <small>Souqna | السوق الإلكتروني الفلسطيني</small></div>
 <nav>
 <a href="#home">الرئيسية</a>
-<a href="#categories">الأقسام</a>
 <a href="#products">المنتجات</a>
-<a href="#stores">المتاجر</a>
-<a href="#affiliate">التسويق بالعمولة</a>
+<a href="#about">من نحن</a>
 </nav>
+</header>
 
-<section class="hero" id="home">
-<h1>أهلاً بك في سوقنا</h1>
-<p>اكتشف أفضل المنتجات والعروض من المتاجر الإلكترونية الفلسطينية.</p>
-<input class="search" id="search" type="search"
-placeholder="ابحث عن منتج..." oninput="searchProducts()">
-</section>
-
-<main class="container">
-
-<section id="categories">
-<h2>تسوق حسب الأقسام</h2>
-<div class="categories">
-<div class="category">📱 الإلكترونيات</div>
-<div class="category">👕 الملابس</div>
-<div class="category">🏠 المنزل</div>
-<div class="category">💄 الجمال</div>
-<div class="category">🎮 الألعاب</div>
-<div class="category">🛒 منتجات متنوعة</div>
+<div class="hero" id="home">
+<h1>كل ما تبحث عنه في سوقنا</h1>
+<p>اكتشف المنتجات المميزة من المتاجر الإلكترونية<br>وتسوق بسهولة من مكان واحد.</p>
+<div class="search">
+<input id="searchInput" type="search" placeholder="ابحث عن منتج...">
+<button onclick="searchProducts()">بحث</button>
 </div>
-</section>
+</div>
+
+<div class="categories">
+<button class="active" onclick="filterCategory('all',this)">الكل</button>
+<button onclick="filterCategory('clothes',this)">👕 الملابس</button>
+<button onclick="filterCategory('fashion',this)">👗 الأزياء</button>
+<button onclick="filterCategory('bags',this)">👜 الحقائب</button>
+<button onclick="filterCategory('shoes',this)">👟 الأحذية</button>
+</div>
 
 <section id="products">
-<h2>منتجات مميزة</h2>
+<h2>منتجات مختارة</h2>
 <div class="products" id="productList">
 
-<div class="product" data-name="سماعات لاسلكية">
-<div class="emoji">🎧</div>
-<h3>سماعات لاسلكية</h3>
-<p>منتج مميز لعشاق التقنية</p>
-<div class="price">ابتداءً من 50 شيكل</div>
-<br>
-<button onclick="showMessage()">اكتشف المنتج</button>
+<div class="card" data-category="clothes" data-name="قميص رجالي">
+<div class="photo">👕</div>
+<h3>قميص رجالي أنيق</h3>
+<div class="price">₪ 59</div>
+<div class="store">متجر شريك</div>
+<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
 </div>
 
-<div class="product" data-name="ساعة ذكية">
-<div class="emoji">⌚</div>
-<h3>ساعة ذكية</h3>
-<p>تصميم أنيق ومميزات متعددة</p>
-<div class="price">ابتداءً من 100 شيكل</div>
-<br>
-<button onclick="showMessage()">اكتشف المنتج</button>
+<div class="card" data-category="fashion" data-name="فستان نسائي">
+<div class="photo">👗</div>
+<h3>فستان نسائي عصري</h3>
+<div class="price">₪ 89</div>
+<div class="store">متجر شريك</div>
+<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
 </div>
 
-<div class="product" data-name="حقيبة عصرية">
-<div class="emoji">👜</div>
-<h3>حقيبة عصرية</h3>
-<p>أناقة تناسب جميع الأوقات</p>
-<div class="price">ابتداءً من 70 شيكل</div>
-<br>
-<button onclick="showMessage()">اكتشف المنتج</button>
+<div class="card" data-category="bags" data-name="حقيبة يد">
+<div class="photo">👜</div>
+<h3>حقيبة يد أنيقة</h3>
+<div class="price">₪ 75</div>
+<div class="store">متجر شريك</div>
+<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
+</div>
+
+<div class="card" data-category="shoes" data-name="حذاء رياضي">
+<div class="photo">👟</div>
+<h3>حذاء رياضي مميز</h3>
+<div class="price">₪ 99</div>
+<div class="store">متجر شريك</div>
+<a href="#" onclick="return visitStore(this)">تسوق الآن</a>
 </div>
 
 </div>
+<div class="empty" id="emptyMessage">لا توجد منتجات مطابقة للبحث.</div>
+<p style="text-align:center;color:#777;font-size:13px;line-height:1.8">
+المنتجات والأسعار المعروضة تجريبية. سيتم إضافة روابط المتاجر والعمولات بعد اعتماد الشراكات.
+</p>
 </section>
 
-<section id="stores">
-<h2>متاجرنا الشريكة</h2>
-<div class="stores">
-<div class="store">
-<h3>متجركم</h3>
-<p>اكتشف المنتجات والعروض</p>
-</div>
-<div class="store">
-<h3>Mart</h3>
-<p>تسوق المنتجات المتنوعة</p>
-</div>
-<div class="store">
-<h3>دروبي</h3>
-<p>اكتشف المزيد من المنتجات</p>
-</div>
+<section id="about">
+<div class="about">
+<h2>من نحن؟</h2>
+<p>سوقنا منصة فلسطينية تهدف إلى تسهيل اكتشاف المنتجات والتسوق من المتاجر الإلكترونية.<br>
+نسعى لتقديم تجربة تسوق بسيطة ومميزة للمستخدم الفلسطيني.</p>
 </div>
 </section>
-
-<section id="affiliate">
-<h2>التسويق بالعمولة</h2>
-<div class="affiliate">
-<h3>تسوق وشارك واربح!</h3>
-<p>نسعى لربط المتسوقين بالمتاجر الإلكترونية
-من خلال نظام التسويق بالعمولة.</p>
-<p>قريباً: برنامج الشركاء والعمولات.</p>
-<button onclick="alert('سيتم فتح التسجيل عند إطلاق البرنامج')">
-انضم إلى شركائنا
-</button>
-</div>
-</section>
-
-</main>
 
 <footer>
-<h2 style="color:white">سوقنا Souqna</h2>
-<p>منصة فلسطينية للتسوق الإلكتروني والتسويق بالعمولة.</p>
-<p>© 2026 جميع الحقوق محفوظة لسوقنا</p>
+<strong>سوقنا | Souqna</strong><br>
+من فلسطين، إلى كل بيت ❤️<br>
+© 2026 سوقنا - جميع الحقوق محفوظة
 </footer>
 
 <script>
-function showMessage(){
-alert("سيتم إضافة رابط المتجر والمنتج قريباً.");
+let currentCategory='all';
+
+function filterCategory(category,button){
+currentCategory=category;
+document.querySelectorAll('.categories button').forEach(b=>b.classList.remove('active'));
+button.classList.add('active');
+searchProducts();
 }
 
 function searchProducts(){
-let value=document.getElementById("search").value.toLowerCase();
-let products=document.querySelectorAll(".product");
-products.forEach(product=>{
-let name=product.dataset.name.toLowerCase();
-product.style.display=name.includes(value)?"block":"none";
+let query=document.getElementById('searchInput').value.trim().toLowerCase();
+let cards=document.querySelectorAll('.card');
+let count=0;
+
+cards.forEach(card=>{
+let name=card.dataset.name.toLowerCase();
+let category=card.dataset.category;
+let matchesName=name.includes(query);
+let matchesCategory=currentCategory==='all'||category===currentCategory;
+card.style.display=matchesName&&matchesCategory?'block':'none';
+if(matchesName&&matchesCategory)count++;
 });
+
+document.getElementById('emptyMessage').style.display=count===0?'block':'none';
 }
+
+function visitStore(link){
+alert('سيتم تفعيل رابط المتجر والتسويق بالعمولة عند اعتماد الشراكة.');
+return false;
+}
+
+document.getElementById('searchInput').addEventListener('input',searchProducts);
 </script>
 
 </body>
